@@ -139,6 +139,8 @@ Issue 11 input-validation cases and their execution results are recorded in
 The team backlog, Sprint 1 and Sprint 2 work, story-point estimates, and
 acceptance criteria are tracked in the [GitHub Project](https://github.com/users/BandosMonkies/projects/3)
 and the repository's GitHub Issues. Estimates should be reviewed by the team.
+The product's user goals and acceptance criteria are documented in the
+[user stories](./docs/user-stories.md).
 
 ## Phase 2 documentation
 
